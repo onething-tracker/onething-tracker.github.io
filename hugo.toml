@@ -15,7 +15,7 @@ buildFuture = false
 [params]
   # Used by search results and link previews. A page's own summary and
   # `images` front matter take precedence over these.
-  description = 'OneThing is a beautiful habit tracker. Master the power of one habit at a time, and make today the day you start.'
+  description = 'OneThing helps you follow through on your commitments. Pick one thing, and make today the day you start.'
   images = ['images/share/default.jpg']
   defaultTheme = 'auto'   # follows the visitor's OS light/dark setting
   ShowReadingTime = true
