@@ -3,6 +3,7 @@ title: "On Looksmaxxing"
 date: 2026-06-01
 slug: "on-looksmaxxing"
 draft: false
+images: ["images/share/on-looksmaxxing.jpg"]
 summary: "Watch the looksmaxxing videos for entertainment if you like, but consistency at the gym beats chasing a jawline."
 ---
 

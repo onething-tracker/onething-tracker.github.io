@@ -3,6 +3,7 @@ title: "OneThing MCP"
 date: 2026-08-01
 slug: "onething-mcp"
 draft: false
+images: ["images/share/onething-mcp.jpg"]
 summary: "The OneThing MCP Server is available — connect your habits to any MCP-compatible AI tool."
 ---
 

@@ -38,14 +38,16 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Pages
-        id: pages
         uses: actions/configure-pages@v5
 
       - name: Build
         env:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        # The address comes from baseURL in hugo.toml. configure-pages reports an
+        # http:// address while Enforce HTTPS is off, which would end up in the
+        # canonical links and the sitemap.
+        run: hugo --gc --minify
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

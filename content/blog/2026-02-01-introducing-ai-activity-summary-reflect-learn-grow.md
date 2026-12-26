@@ -3,6 +3,7 @@ title: "Introducing AI Activity Summary: Reflect, Learn, Grow"
 date: 2026-02-01
 slug: "introducing-ai-activity-summary-reflect-learn-grow"
 draft: false
+images: ["images/share/introducing-ai-activity-summary-reflect-learn-grow.jpg"]
 summary: "A new summary of your activity, generated at the start of every month."
 ---
 

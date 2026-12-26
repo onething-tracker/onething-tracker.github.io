@@ -3,6 +3,7 @@ title: "Own the first move"
 date: 2026-12-01
 slug: "own-the-first-move"
 draft: false
+images: ["images/share/own-the-first-move.jpg"]
 summary: "We wish we could offer a Black Friday deal, but the first step has to come from you. What's your one thing?"
 ---
 

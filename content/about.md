@@ -1,7 +1,7 @@
 ---
 title: "About OneThing"
 url: "/about/"
-summary: "OneThing is a beautiful habit tracker."
+summary: "OneThing helps you follow through on your commitments."
 ShowReadingTime: false
 ShowBreadCrumbs: false
 ShowPostNavLinks: false

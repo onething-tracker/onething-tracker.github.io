@@ -43,6 +43,12 @@ hugo new content/posts/my-post.md
 Front matter comes from `archetypes/default.md`. Posts with `draft: true` are
 excluded from production builds; drop the flag or set it to `false` to publish.
 
+## Share images
+
+Link previews use a 1200x630 picture from `static/images/share/`. To give a post
+its own, save one there and add `images: ["images/share/<slug>.jpg"]` to the
+front matter. Posts without it use `default.jpg`.
+
 ## Deployment
 
 Every push to `main` triggers `.github/workflows/hugo.yml`, which builds the site
