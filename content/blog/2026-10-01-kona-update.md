@@ -3,6 +3,7 @@ title: "Kona, six months on"
 date: 2026-10-01
 slug: "kona-update"
 draft: false
+images: ["images/share/kona-update.jpg"]
 summary: "We're building prompt chips into Kona to help you get back on track, stay motivated, and stick with your habits."
 ---
 

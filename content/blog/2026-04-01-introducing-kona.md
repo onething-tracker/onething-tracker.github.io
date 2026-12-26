@@ -3,6 +3,7 @@ title: "Introducing Kona"
 date: 2026-04-01
 slug: "introducing-kona"
 draft: false
+images: ["images/share/introducing-kona.jpg"]
 summary: "Meet Kona, your personal habit coach — and what we're planning to teach it next."
 ---
 

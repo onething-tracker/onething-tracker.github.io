@@ -3,6 +3,7 @@ title: "Put the phone down"
 date: 2026-11-01
 slug: "put-the-phone-down"
 draft: false
+images: ["images/share/put-the-phone-down.jpg"]
 summary: "Walking your dog is a chance to enjoy nature. Get rid of your phone and enjoy the moment."
 ---
 
