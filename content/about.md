@@ -10,9 +10,8 @@ hideMeta: true
 ---
 
 <section class="about-hero">
+  <img src="/images/about/banner.jpg" alt="Two people walking a riverside path in Melbourne, with the city skyline behind" class="about-banner">
   <p class="about-tagline">OneThing helps you follow through on your commitments.</p>
-  {{< store-badges >}}
-  <img src="/images/about/banner.jpg" alt="A runner on a waterfront path at sunrise, city skyline across the water" class="about-banner">
   <div class="about-why">
     <p>Deciding to do something is easy. Doing it on an ordinary, busy day is harder, and it can slip by before you notice.</p>
     <p>Choose one thing. OneThing reminds you at the time you pick, while it still needs doing, and celebrates when you've done it.</p>
