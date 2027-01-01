@@ -12,7 +12,7 @@
 }
 
 /* Spans the content column so its edges line up with the title, tagline and
-   cards. The artwork is 2048px wide, so it is still downscaled at every
+   cards. The artwork is 2400px wide, so it is still downscaled at every
    viewport and stays sharp on high-DPI screens. */
 .about-hero img.about-banner {
   width: 100%;
@@ -24,6 +24,17 @@
   font-size: 24px;
   font-weight: 600;
   margin-top: 28px;
+}
+
+.about-why {
+  max-width: 640px;
+  margin: 16px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.about-why p + p {
+  margin-top: 12px;
 }
 
 .about-grid {
@@ -47,11 +58,10 @@
 .about-card img {
   width: 100%;
   max-width: 300px;
-  aspect-ratio: 946 / 2048;
+  aspect-ratio: 996 / 2123;
   height: auto;
   object-fit: contain;
   object-position: top;
-  border-radius: 12px;
 }
 
 .about-card figcaption {
