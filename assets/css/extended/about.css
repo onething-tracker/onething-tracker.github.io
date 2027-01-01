@@ -23,7 +23,22 @@
 .about-tagline {
   font-size: 24px;
   font-weight: 600;
-  margin-top: 28px;
+  margin-top: 0;
+}
+
+.about-hero .footer-badges {
+  margin-bottom: 24px;
+}
+
+.about-why {
+  max-width: 640px;
+  margin: 28px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.about-why p + p {
+  margin-top: 12px;
 }
 
 .about-grid {
