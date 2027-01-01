@@ -1,7 +1,7 @@
 ---
 title: "About OneThing"
 url: "/about/"
-summary: "OneThing is a beautiful habit tracker."
+summary: "OneThing helps you follow through on your commitments."
 ShowReadingTime: false
 ShowBreadCrumbs: false
 ShowPostNavLinks: false
@@ -11,32 +11,32 @@ hideMeta: true
 
 <section class="about-hero">
   <img src="/images/about/banner.jpg" alt="A runner on a waterfront path at sunrise, city skyline across the water" class="about-banner">
-  <p class="about-tagline">OneThing is a beautiful habit tracker.</p>
+  <p class="about-tagline">OneThing helps you follow through on your commitments.</p>
 </section>
 
 <section class="about-grid">
   <figure class="about-card">
-    <img src="/images/about/welcome.png" alt="OneThing welcome screen" loading="lazy">
-    <figcaption>Master the power of one habit at a time</figcaption>
+    <img src="/images/about/choose.webp" alt="The first screen, asking What's your one thing?" width="996" height="2123" loading="lazy">
+    <figcaption>Follow through on one thing</figcaption>
   </figure>
   <figure class="about-card">
-    <img src="/images/about/habits-list.jpg" alt="List of habits with the current week" loading="lazy">
-    <figcaption>View all your habits</figcaption>
+    <img src="/images/about/first-day.webp" alt="A kookaburra asking Have you done it today?" width="996" height="2123" loading="lazy">
+    <figcaption>Proactive, not passive</figcaption>
   </figure>
   <figure class="about-card">
-    <img src="/images/about/mark-days.jpg" alt="Habit detail with days marked as done" loading="lazy">
-    <figcaption>Mark the days you've done your habit</figcaption>
+    <img src="/images/about/reminder.webp" alt="Choosing what you want to do and when to be reminded" width="996" height="2123" loading="lazy">
+    <figcaption>A nudge at the time you choose</figcaption>
   </figure>
   <figure class="about-card">
-    <img src="/images/about/create-habit.jpg" alt="Creating a new habit and setting its frequency" loading="lazy">
-    <figcaption>Create a new habit, define how often you want to do it</figcaption>
+    <img src="/images/about/done.webp" alt="A kookaburra celebrating that everything is done for today" width="996" height="2123" loading="lazy">
+    <figcaption>Keep your word today</figcaption>
   </figure>
   <figure class="about-card">
-    <img src="/images/about/history.jpg" alt="Past months of habit activity" loading="lazy">
-    <figcaption>View past history</figcaption>
+    <img src="/images/about/habits.webp" alt="Three commitments with the days ticked this week" width="996" height="2123" loading="lazy">
+    <figcaption>Your commitments, in sight</figcaption>
   </figure>
   <figure class="about-card">
-    <img src="/images/about/customise.jpg" alt="Colour picker for customising a habit" loading="lazy">
-    <figcaption>Customise your habit</figcaption>
+    <img src="/images/about/calendar.webp" alt="A month of ticked days and the current streak" width="996" height="2123" loading="lazy">
+    <figcaption>Watch your follow-through grow</figcaption>
   </figure>
 </section>
